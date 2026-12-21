@@ -7,7 +7,9 @@ nav {
     color: blue;
     text-decoration: none;
     gap:calc(20px);
+    background-color: black;
     padding: 10px;
+    justify-content: space-between;
     
 }
 .nav-link{
